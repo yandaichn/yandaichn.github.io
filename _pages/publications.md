@@ -37,7 +37,7 @@ Slides 60m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents.pdf|slides
 Slides 15m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents_Short.pdf|slides
 " %}
 {% endcapture %}
-{% include pub-item.html venue="NeurIPS" year="2025" content=pub %}
+{% include pub-item.html venue="NeurIPS" year="2025" note="Major @ OR" content=pub %}
 
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2502.08412" target="_blank" rel="noopener">Non-Monetary Mechanism Design without Priors: Achieving Efficiency via Adaptive Costly Audits</a>  
@@ -51,7 +51,7 @@ Ext. Abstract|https://proceedings.mlr.press/v291/dai25a.html|abstract
 Slides|/files/slides_COLT25_Mech_Design_via_Audits.pdf|slides
 " %}
 {% endcapture %}
-{% include pub-item.html venue="COLT" year="2025" content=pub %}
+{% include pub-item.html venue="COLT" year="2025" note="Major @ OR" content=pub %}
 
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2611.10345" target="_blank" rel="noopener">The Power of Two Choices in Dynamic Pricing: As Good As Full Feedback, Instance-Wise</a>  
