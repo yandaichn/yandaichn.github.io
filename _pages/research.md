@@ -10,6 +10,8 @@ A firm sets prices from what customers buy, and allocates internal resources fro
 
 My research builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
 
+<p class="pub-legend">* stands for equal contribution, (α-β) for alphabetical order, and <i class="fas fa-graduation-cap author-mark" aria-hidden="true"></i> for supervising author.</p>
+
 # Mechanism Design, Pricing, and Resource Allocation
 <ul class="pub-list">
 {% include pubs/IAPD.md %}
@@ -24,7 +26,6 @@ My research builds upon my background in **learning theory**: bandits, online le
 </ul>
 
 # Learning Theory
-(* stands for equal contribution.)
 
 ## Bandits and Online Learning
 <ul class="pub-list">
@@ -93,8 +94,8 @@ Blog Post|https://www.linkedin.com/posts/negin-nikki-golrezaei-b5137229_llm-rag-
 <ul class="pub-list">
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2611.17214" target="_blank" rel="noopener">Introducing Feedback Delays to Non-Delayed Adversarial MDPs: Optimal √S and √K Dependencies in Tabular and Linear AMDPs</a>  
-Aarush Kulkarni, Khang Nguyen, William Chang, <strong class="author-highlight">Yan Dai</strong>.  
-<em>Mentoring project</em> with UCLA undergraduates.
+Aarush Kulkarni, Khang Nguyen, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Supervising author" aria-label="Supervising author" role="img"></i>.  
+
 {% include pub-links.html links="
 Preprint|https://arxiv.org/abs/2611.17214|paper
 Slides 45min|/files/slides_Introduced_Feedback_Delays_AMDPs.pdf|slides
@@ -116,7 +117,7 @@ Slides|/files/slides_COLT24_Linear_Markov_Games.pdf|slides
 
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2301.12942" target="_blank" rel="noopener">Refined Regret for Adversarial MDPs with Linear Function Approximation</a>  
-<strong class="author-highlight">Yan Dai</strong>, Haipeng Luo, Chen-Yu Wei, Julian Zimmert.  
+(α-β)&nbsp;<strong class="author-highlight">Yan Dai</strong>, Haipeng Luo, Chen-Yu Wei, Julian Zimmert.  
 
 {% include pub-links.html links="
 Preprint|https://arxiv.org/abs/2301.12942|paper
@@ -141,9 +142,9 @@ Video|https://neurips.cc/virtual/2022/poster/54395|video
 
 <!-- {% capture pub %}
 <span class="pub-title">Learning Adversarial Continuous MDPs with Bandit Feedback and Unknown Transitions</span>  
-Aarush Kulkarni, Khang Nguyen, Ricardo Parada, Kenny Guo, William Chang, <strong class="author-highlight">Yan Dai</strong>.
+Aarush Kulkarni, Khang Nguyen, Ricardo Parada, Kenny Guo, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Supervising author" aria-label="Supervising author" role="img"></i>.
 {% endcapture %}
-{% include pub-item.html venue="Working" note="Mentoring Project" content=pub %} -->
+{% include pub-item.html venue="Working" content=pub %} -->
 
 </ul>
 
@@ -171,3 +172,11 @@ Video|https://neurips.cc/virtual/2023/poster/69875|video
 {% endcapture %}
 {% include pub-item.html venue="NeurIPS" year="2023" content=pub %}
 </ul>
+
+# Professional Service
+**Journal Reviewer**:
+* **OR & Economics**: *Operations Research* (OR); *Mathematics of Operations Research* (MOR); *Games and Economic Behavior* (GEB).
+* **Machine Learning**: *Journal of Machine Learning Research* (JMLR); *IEEE Transactions on Pattern Analysis and Machine Intelligence* (TPAMI); *Machine Learning* (MLJ); *Transactions on Machine Learning Research* (TMLR).
+* **Networking & Systems**: *IEEE/ACM Transactions on Networking* (TON); *Performance Evaluation* (PEVA); *IEEE Internet of Things Journal* (IoT-J).
+
+**Conference Reviewer**: COLT 2025; ICML 2026 (*Gold Reviewer*), 2025, 2023; NeurIPS 2026, 2025, 2024, 2023, 2022; ICLR 2027, 2025, 2024; AISTATS 2027, 2026, 2025, 2023, 2022; AAAI 2027, 2026; ALT 2023.

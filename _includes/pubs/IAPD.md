@@ -1,9 +1,9 @@
 {% capture pub %}
-<a class="pub-title" href="https://arxiv.org/abs/2507.09473" target="_blank" rel="noopener">Efficiency, Feasibility, Incentive-Awareness in Constrained Online Resource Allocation</a>  
+<a class="pub-title" href="https://arxiv.org/abs/2507.09473" target="_blank" rel="noopener">Efficiency, Feasibility, and Incentive-Awareness in Constrained Online Resource Allocation</a>  
 <strong class="author-highlight">Yan Dai</strong>, Negin Golrezaei, Patrick Jaillet.  
 <strong class="pub-highlight">Major Revision</strong> at <em>Operations Research</em>.  
-{% unless include.compact %}<em>First Place</em>, ACM Student Research Competition, SIGMETRICS'25.  
-<details markdown="block">
+<em>First Place</em>, ACM Student Research Competition, SIGMETRICS'25.  
+{% unless include.compact %}<details markdown="block">
 <summary>Other presentations</summary>
 
 * As an invited speaker, [*Peking University CFCS Peer Talk*](https://cfcs.pku.edu.cn/english/events/cs_peer_talks/424bb2b95ccb4fc48edb29673ad9686e.htm), Beijing, China (Nov 2026)

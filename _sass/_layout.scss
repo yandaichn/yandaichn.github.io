@@ -153,6 +153,22 @@ body.sticky-bottom-footer {
   color: var(--author-highlight-color);
 }
 
+/* Supervising-author mark (graduation cap), as \mentor in the CV */
+.author-mark {
+  font-size: 0.95em;
+  color: var(--global-theme-color);
+}
+
+.author-highlight + .author-mark {
+  margin-left: 0.25em;
+}
+
+/* Author-order legend at the top of the Research page */
+.pub-legend {
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+}
+
 .pub-title {
   display: inline-block;
   margin-bottom: 0.12rem;
