@@ -153,10 +153,10 @@ body.sticky-bottom-footer {
   color: var(--author-highlight-color);
 }
 
-/* Supervising-author mark (graduation cap), as \mentor in the CV */
+/* "Proposed and led" mark (graduation cap), as \mentor in the CV */
 .author-mark {
   font-size: 0.95em;
-  color: var(--global-theme-color);
+  color: inherit;
 }
 
 .author-highlight + .author-mark {

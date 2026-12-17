@@ -10,7 +10,7 @@ A firm sets prices from what customers buy, and allocates internal resources fro
 
 My research builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
 
-<p class="pub-legend">* stands for equal contribution, (α-β) for alphabetical order, and <i class="fas fa-graduation-cap author-mark" aria-hidden="true"></i> for supervising author.</p>
+<p class="pub-legend">First author is the lead unless marked. *: co-first author; (α-β): alphabetical order; <i class="fas fa-graduation-cap author-mark" aria-hidden="true"></i>: proposed and led the project.</p>
 
 # Mechanism Design, Pricing, and Resource Allocation
 <ul class="pub-list">
@@ -94,7 +94,7 @@ Blog Post|https://www.linkedin.com/posts/negin-nikki-golrezaei-b5137229_llm-rag-
 <ul class="pub-list">
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2611.17214" target="_blank" rel="noopener">Introducing Feedback Delays to Non-Delayed Adversarial MDPs: Optimal √S and √K Dependencies in Tabular and Linear AMDPs</a>  
-Aarush Kulkarni, Khang Nguyen, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Supervising author" aria-label="Supervising author" role="img"></i>.  
+Aarush Kulkarni, Khang Nguyen, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Proposed and led the project" aria-label="Proposed and led the project" role="img"></i>.  
 
 {% include pub-links.html links="
 Preprint|https://arxiv.org/abs/2611.17214|paper
@@ -142,7 +142,7 @@ Video|https://neurips.cc/virtual/2022/poster/54395|video
 
 <!-- {% capture pub %}
 <span class="pub-title">Learning Adversarial Continuous MDPs with Bandit Feedback and Unknown Transitions</span>  
-Aarush Kulkarni, Khang Nguyen, Ricardo Parada, Kenny Guo, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Supervising author" aria-label="Supervising author" role="img"></i>.
+Aarush Kulkarni, Khang Nguyen, Ricardo Parada, Kenny Guo, William Chang, <strong class="author-highlight">Yan Dai</strong><i class="fas fa-graduation-cap author-mark" title="Proposed and led the project" aria-label="Proposed and led the project" role="img"></i>.
 {% endcapture %}
 {% include pub-item.html venue="Working" content=pub %} -->
 
