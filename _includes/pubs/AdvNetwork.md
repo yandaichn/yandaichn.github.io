@@ -1,8 +1,8 @@
 {% capture pub %}
 <a class="pub-title" href="https://dl.acm.org/doi/10.1145/3700413" target="_blank" rel="noopener">Adversarial Network Optimization under Bandit Feedback: Maximizing Utility in Non-Stationary Multi-Hop Networks</a>  
-**<span class="author-highlight">Yan Dai</span>** and Longbo Huang.  
-{% unless include.compact %}In *Proceedings of the ACM on Measurement and Analysis of Computing Systems*, 8(3):31, 2024.  
-{% endunless %}<span class="pub-highlight">Best Paper Award, ACM SIGMETRICS'25.</span>{% unless include.compact %}
+<strong class="author-highlight">Yan Dai</strong> and Longbo Huang.  
+{% unless include.compact %}In <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em>, 8(3):31, 2024.  
+{% endunless %}<strong class="pub-highlight">Best Paper Award</strong>, ACM SIGMETRICS'25.{% unless include.compact %}
 
 {% include pub-links.html links="
 Journal|https://dl.acm.org/doi/10.1145/3700413|paper

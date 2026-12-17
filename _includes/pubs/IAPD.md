@@ -1,9 +1,8 @@
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2507.09473" target="_blank" rel="noopener">Efficiency, Feasibility, Incentive-Awareness in Constrained Online Resource Allocation</a>  
-**<span class="author-highlight">Yan Dai</span>**, Negin Golrezaei, Patrick Jaillet.  
-<span class="pub-highlight">Major Revision at *Operations Research*.</span>  
-{% unless include.compact %}Early version accepted to NeurIPS'25.  
-*First Place*, ACM Student Research Competition, SIGMETRICS'25.  
+<strong class="author-highlight">Yan Dai</strong>, Negin Golrezaei, Patrick Jaillet.  
+<strong class="pub-highlight">Major Revision</strong> at <em>Operations Research</em>.  
+{% unless include.compact %}<em>First Place</em>, ACM Student Research Competition, SIGMETRICS'25.  
 <details markdown="block">
 <summary>Other presentations</summary>
 

@@ -1,7 +1,7 @@
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2606.12260" target="_blank" rel="noopener">Market Design for AI: Beyond the Copyright Binary</a>  
-**<span class="author-highlight">Yan Dai</span>**, Maryam Farboodi, Negin Golrezaei, Sepehr Shahshahani.  
-Early version accepted to 2026 MSOM Service Operations SIG (*10 of 96 accepted*).
+<strong class="author-highlight">Yan Dai</strong>, Maryam Farboodi, Negin Golrezaei, Sepehr Shahshahani.  
+Early version accepted to 2026 MSOM Service Operations SIG (<em>10 of 96 accepted</em>).
 {% unless include.compact %}<details markdown="block">
 <summary>Other presentations</summary>
 

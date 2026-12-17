@@ -155,8 +155,10 @@ body.sticky-bottom-footer {
 
 .pub-title {
   display: inline-block;
+  margin-bottom: 0.12rem;
   color: var(--global-text-color);
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 600;
   line-height: 1.28;
   text-decoration: none;
 }
@@ -175,7 +177,7 @@ a.pub-title:hover {
     display: grid;
     grid-template-columns: 7.5rem minmax(0, 1fr);
     column-gap: 0.75rem;
-    padding: 0.48rem 0 0.52rem;
+    padding: 0.85rem 0 0.9rem;
     border-bottom: 1px solid var(--global-divider-color);
   }
 
@@ -194,8 +196,10 @@ a.pub-title:hover {
   }
 
   .pub-venue {
-    color: var(--global-text-color-light);
-    font-weight: 500;
+    color: color-mix(in srgb, var(--global-text-color) 72%, var(--global-bg-color));
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.01em;
     white-space: nowrap;
   }
 
@@ -294,7 +298,7 @@ a.pub-title:hover {
 
 .pub-highlight {
   color: var(--global-theme-color);
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .about-intro > p a,
