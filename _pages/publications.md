@@ -6,62 +6,17 @@ nav: true
 nav_order: 1
 ---
 
+My research is on mechanism design, pricing, and resource allocation with feedback from strategic agents, building on my work in learning theory.
+
 Check my [Google Scholar profile](https://scholar.google.com/citations?user=gkG4z3IAAAAJ) for more information! (* stands for equal contribution.)
 
 # Mechanism Design, Pricing, and Resource Allocation
 <ul class="pub-list">
-{% capture pub %}
-<a class="pub-title" href="https://arxiv.org/abs/2507.09473" target="_blank" rel="noopener">Efficiency, Feasibility, Incentive-Awareness in Constrained Online Resource Allocation</a>  
-**<span class="author-highlight">Yan Dai</span>**, Negin Golrezaei, Patrick Jaillet.  
-**Major Revision at *Operations Research*.**  
-Early version accepted to NeurIPS 2025 <span class="pub-secondary">(under the title "Incentive-Aware Dynamic Resource Allocation under Long-Term Cost Constraints").</span><br>
-**<font color="red">1st place</font>** in ACM Student Research Competition (SRC), SIGMETRICS 2025.  
-<details markdown="block">
-<summary>Other presentations</summary>
+{% include pubs/online-lp-strategic.md %}
 
-* As an invited speaker, [*Peking University CFCS Peer Talk*](https://cfcs.pku.edu.cn/english/events/cs_peer_talks/424bb2b95ccb4fc48edb29673ad9686e.htm), Beijing, China (Nov 2026)
-* As an invited speaker, [*Tsinghua University IIIS Seminar*](https://iiis.tsinghua.edu.cn/info/1044/5051.htm), Beijing, China (Nov 2026)
-* [*Asia-Pacific Operations Research Societies (APORS) Youth Forum*](http://apors.org/apors-youth-forum-2026/), Singapore (Nov 2026)
-* [*Cornell ORIE Young Researchers Workshop*](https://www.duffield.cornell.edu/orie/young-researchers-workshop/), Ithaca, NY (Oct 2026)
-* As a finalist, [*Citadel Securities PhD Summit*](https://www.citadelsecurities.com/careers/programs-and-events/phd-summit/), Miami, FL (Apr 2026)
-* As a finalist, [*TwoSigma PhD Fellowship Final Presentation*](https://www.linkedin.com/posts/two-sigma-investments_two-sigma-2025-phd-fellowship-activity-7432484564134051842-6gzN), New York, NY (Feb 2026)
-* As an invited speaker, [*International Seminar on Foundational AI*](https://mp.weixin.qq.com/s/9w8J2LiC0Ocn69-Y5vAM3w), online (Nov 2025)
-* [*MIT CSAIL Machine Learning Tea Talk*](https://www.csail.mit.edu/event/ml-tea-pddl-instruct-enhancing-symbolic-planning-capabilities-llms-through-logical-chain), Cambridge, MA (Nov 2025)
-* As an invited speaker, [*UMass Amherst Theory Seminar*](https://theory.cs.umass.edu/seminar-f25#incentive-aware-dynamic-resource-allocation-under-long-term-cost-constraints), Amherst, MA (Oct 2025)
-* As an invited talk, [*INFORMS Annual Meeting*](https://meetings.informs.org/wordpress/annual2025/agenda/), Atlanta, GA (Oct 2025)
-* MIT Operations Research Student Seminar, Cambridge, MA (Sep 2025)
-</details>
-{% include pub-links.html links="
-Preprint|https://arxiv.org/abs/2507.09473|paper
-Slides 60m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents.pdf|slides
-Slides 15m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents_Short.pdf|slides
-" %}
-{% endcapture %}
-{% include pub-item.html venue="NeurIPS" year="2025" note="Major @ OR" content=pub %}
+{% include pubs/audits.md %}
 
-{% capture pub %}
-<a class="pub-title" href="https://arxiv.org/abs/2502.08412" target="_blank" rel="noopener">Non-Monetary Mechanism Design without Priors: Achieving Efficiency via Adaptive Costly Audits</a>  
-**<span class="author-highlight">Yan Dai</span>**, Moïse Blanchard, Patrick Jaillet.  
-**Major Revision at *Operations Research*.**  
-Early version accepted to COLT 2025 <span class="pub-secondary">(under the title "Non-Monetary Mechanism Design without Distributional Information: Using Scarce Audits Wisely").</span>
-
-{% include pub-links.html links="
-Preprint|https://arxiv.org/abs/2502.08412|paper
-Ext. Abstract|https://proceedings.mlr.press/v291/dai25a.html|abstract
-Slides|/files/slides_COLT25_Mech_Design_via_Audits.pdf|slides
-" %}
-{% endcapture %}
-{% include pub-item.html venue="COLT" year="2025" note="Major @ OR" content=pub %}
-
-{% capture pub %}
-<a class="pub-title" href="https://arxiv.org/abs/2611.10345" target="_blank" rel="noopener">The Power of Two Choices in Dynamic Pricing: As Good As Full Feedback, Instance-Wise</a>  
-**<span class="author-highlight">Yan Dai</span>**, Tao Lin, Aleksandrs Slivkins.
-{% include pub-links.html links="
-Preprint|https://arxiv.org/abs/2611.10345|paper
-Slides|/files/slides_Power_of_Two_Choices.pdf|slides
-" %}
-{% endcapture %}
-{% include pub-item.html venue="Under Review" content=pub %}
+{% include pubs/two-choices.md %}
 
 
 {% capture pub %}
@@ -89,22 +44,11 @@ Slides 30m|/files/slides_GenAI_Data_Market.pdf|slides
 {% include pub-item.html venue="Working Paper" content=pub %}
 </ul>
 
-# Bandits and Online Learning Theory
-<ul class="pub-list">
-{% capture pub %}
-<a class="pub-title" href="https://dl.acm.org/doi/10.1145/3700413" target="_blank" rel="noopener">Adversarial Network Optimization under Bandit Feedback: Maximizing Utility in Non-Stationary Multi-Hop Networks</a>  
-**<span class="author-highlight">Yan Dai</span>** and Longbo Huang.  
-In *Proceedings of the ACM on Measurement and Analysis of Computing Systems*, 8(3):31 2024.  
-**<font color="red">Best Paper Award</font>** of **ACM SIGMETRICS 2025**.
+# Learning Theory
 
-{% include pub-links.html links="
-Journal|https://dl.acm.org/doi/10.1145/3700413|paper
-Ext. Abstract|https://dl.acm.org/doi/10.1145/3726854.3727270|abstract
-Slides 20m|/files/slides_SIGMETRICS25_ANO_Bandit_Feedback.pdf|slides
-Video 5m|https://youtu.be/DY2Qdu-Gk_8?si=9MKIHiEjfr0beQi4|video
-" %}
-{% endcapture %}
-{% include pub-item.html venue="SIGMETRICS" year="2025" note="Best Paper Award" content=pub %}
+## Bandits and Online Learning
+<ul class="pub-list">
+{% include pubs/network-bandit.md %}
 
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2410.03284" target="_blank" rel="noopener">uniINF: Best-of-Both-Worlds Algorithm for Parameter-Free Heavy-Tailed MABs</a>  
@@ -163,7 +107,7 @@ Blog Post|https://www.linkedin.com/posts/negin-nikki-golrezaei-b5137229_llm-rag-
 {% include pub-item.html venue="Working Paper" content=pub %} -->
 </ul>
 
-# Reinforcement Learning Theory
+## Reinforcement Learning Theory
 <ul class="pub-list">
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2611.17214" target="_blank" rel="noopener">Introducing Feedback Delays to Non-Delayed Adversarial MDPs: Optimal √S and √K Dependencies in Tabular and Linear AMDPs</a>  
@@ -220,7 +164,7 @@ Aarush Kulkarni, Khang Nguyen, Ricardo Parada, Kenny Guo, William Chang, **<span
 
 </ul>
 
-# Optimization for Deep Learning
+## Optimization for Deep Learning
 <ul class="pub-list">
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2402.01567" target="_blank" rel="noopener">Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise</a>  

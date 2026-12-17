@@ -21,7 +21,20 @@ Hi! I am a third-year PhD student at [**Operations Research Center (ORC), MIT**]
 
 I obtained my Bachelor's degree from [**Yao Class, Tsinghua**](https://iiis.tsinghua.edu.cn/en/) in 2024. I am extremely grateful to [Longbo Huang](https://people.iiis.tsinghua.edu.cn/~huang/), [Haipeng Luo](https://haipeng-luo.net/), [Simon S. Du](https://simonshaoleidu.com/), and [Suvrit Sra](https://optml.mit.edu/) who introduced me to the world of learning theory.
 
-My current research focuses on the intersection of **Economics and Computer Science (EconCS)**, specifically on mechanism design, pricing, and resource allocation with feedback from strategic agents. It builds on my work in **Learning Theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
+My research studies how a platform should **allocate resources and set prices when it must learn from strategic agents**, without knowing their distributions. I design mechanisms that stay incentive compatible while learning, sacrificing as little revenue or welfare as possible to prevent misreporting. This work builds on my background in **Learning Theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
+
+# Selected Publications
+<ul class="pub-list">
+{% include pubs/online-lp-strategic.md %}
+
+{% include pubs/audits.md %}
+
+{% include pubs/two-choices.md %}
+
+{% include pubs/network-bandit.md %}
+</ul>
+
+I have also worked on bandits, online learning, and reinforcement learning theory, with papers at COLT, ICML, NeurIPS, and ICLR (including an ICLR'25 Spotlight). See [all publications]({{ '/publications/' | relative_url }}).
 
 # Recent News
 <ul class="news-list-lite">
