@@ -1,9 +1,9 @@
 {% capture pub %}
 <a class="pub-title" href="https://arxiv.org/abs/2507.09473" target="_blank" rel="noopener">Efficiency, Feasibility, Incentive-Awareness in Constrained Online Resource Allocation</a>  
 **<span class="author-highlight">Yan Dai</span>**, Negin Golrezaei, Patrick Jaillet.  
-**Major Revision at *Operations Research*.**  
-Early version accepted to NeurIPS 2025 <span class="pub-secondary">(under the title "Incentive-Aware Dynamic Resource Allocation under Long-Term Cost Constraints").</span><br>
-**<font color="red">1st place</font>** in ACM Student Research Competition (SRC), SIGMETRICS 2025.  
+<span class="pub-highlight">Major Revision at *Operations Research*.</span>  
+{% unless include.compact %}Early version accepted to NeurIPS'25.  
+*First Place*, ACM Student Research Competition, SIGMETRICS'25.  
 <details markdown="block">
 <summary>Other presentations</summary>
 
@@ -23,6 +23,6 @@ Early version accepted to NeurIPS 2025 <span class="pub-secondary">(under the ti
 Preprint|https://arxiv.org/abs/2507.09473|paper
 Slides 60m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents.pdf|slides
 Slides 15m|/files/slides_NeurIPS25_Online_LP_Strategic_Agents_Short.pdf|slides
-" %}
+" %}{% endunless %}
 {% endcapture %}
-{% include pub-item.html venue="NeurIPS" year="2025" note="Major @ OR" content=pub %}
+{% include pub-item.html venue="NeurIPS" year="2025" content=pub %}

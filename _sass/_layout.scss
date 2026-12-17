@@ -155,8 +155,8 @@ body.sticky-bottom-footer {
 
 .pub-title {
   display: inline-block;
-  color: var(--global-theme-color);
-  font-weight: 450;
+  color: var(--global-text-color);
+  font-weight: 500;
   line-height: 1.28;
   text-decoration: none;
 }
@@ -194,15 +194,16 @@ a.pub-title:hover {
   }
 
   .pub-venue {
-    color: var(--global-theme-color);
+    color: var(--global-text-color-light);
+    font-weight: 500;
     white-space: nowrap;
   }
 
   .pub-note {
     max-width: 100%;
-    color: red;
+    color: var(--global-text-color-light);
     font-size: 0.76rem;
-    font-style: italic;
+    font-style: normal;
     font-weight: 500;
     overflow-wrap: anywhere;
   }
@@ -291,32 +292,46 @@ a.pub-title:hover {
   font-size: 0.82rem;
 }
 
+.pub-highlight {
+  color: var(--global-theme-color);
+  font-weight: 500;
+}
+
+.about-intro > p a,
+.post article > p a,
+.news-list-lite a {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--global-text-color) 30%, transparent);
+  text-underline-offset: 0.18em;
+
+  &:hover {
+    color: var(--global-hover-color);
+    text-decoration-color: currentColor;
+  }
+}
+
 .pub-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem;
+  gap: 0.3rem 0.95rem;
   margin: 0.28rem 0 0.12rem;
 }
 
 .pub-link {
-  --pub-link-color: var(--global-theme-color);
+  --pub-link-color: var(--global-text-color-light);
   display: inline-flex;
   align-items: center;
   gap: 0.28rem;
-  border: 1px solid color-mix(in srgb, var(--pub-link-color) 34%, var(--global-divider-color));
-  border-radius: 999px;
-  padding: 0.2rem 0.48rem;
-  background: color-mix(in srgb, var(--pub-link-color) 8%, transparent);
+  padding: 0;
   color: var(--pub-link-color);
-  font-size: 0.76rem;
-  font-weight: 500;
+  font-size: 0.8rem;
+  font-weight: 400;
   line-height: 1.25;
   text-decoration: none;
 
   &:hover {
-    border-color: var(--pub-link-color);
-    background: color-mix(in srgb, var(--pub-link-color) 13%, transparent);
-    color: var(--pub-link-color);
+    color: var(--global-hover-color);
     text-decoration: none;
   }
 

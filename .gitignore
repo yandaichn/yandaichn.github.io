@@ -3,3 +3,14 @@ _site/
 !CV_Yan.pdf
 !files/
 !files/*.pdf
+
+# AI agent files (local only)
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.agents/
+.codex/
+.gemini/
+.cursor/
+.github/copilot-instructions.md
