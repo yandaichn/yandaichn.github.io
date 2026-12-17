@@ -21,9 +21,13 @@ Hi! I am a PhD candidate at [**Operations Research Center (ORC), MIT**](https://
 
 I obtained my Bachelor's degree from [**Yao Class, Tsinghua**](https://iiis.tsinghua.edu.cn/en/) in 2024. I am extremely grateful to [Longbo Huang](https://people.iiis.tsinghua.edu.cn/~huang/), [Haipeng Luo](https://haipeng-luo.net/), [Simon S. Du](https://simonshaoleidu.com/), and [Suvrit Sra](https://optml.mit.edu/) who introduced me to the world of learning theory.
 
-My research studies how a platform should allocate resources and set prices when it starts with **no prior knowledge** and must **learn from strategic agents**. I design mechanisms that elicit near-truthful behavior while the platform learns, sacrificing as little revenue or welfare as possible. My research builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
+My research studies how a platform should allocate resources or set prices when it starts with **no prior knowledge** and must **learn from strategic agents**. I design mechanisms that elicit near-truthful behavior while the platform learns, sacrificing as little revenue or welfare as possible.
+
+This builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
 
 # Selected Publications
+See [Research]({{ '/research/' | relative_url }}) for my other papers in mechanism design and learning theory.
+
 <ul class="pub-list">
 {% include pubs/IAPD.md compact=true %}
 
@@ -33,8 +37,6 @@ My research studies how a platform should allocate resources and set prices when
 
 {% include pubs/AdvNetwork.md compact=true %}
 </ul>
-
-See [Research]({{ '/research/' | relative_url }}) for my other papers in mechanism design and learning theory :)
 
 # Recent News
 <ul class="news-list-lite">
