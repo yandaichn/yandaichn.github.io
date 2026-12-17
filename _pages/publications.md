@@ -6,7 +6,7 @@ nav: true
 nav_order: 1
 ---
 
-A firm sets prices from what customers buy, and allocates internal resources from what teams report. It starts with **no prior knowledge** and must **learn from these strategic agents**. I design mechanisms that elicit near-truthful behavior while the firm learns, sacrificing as little revenue or welfare as possible (the first half of this page). My research builds upon my other works in learning theory, listed in the second half of this page.
+A firm sets prices from what customers buy, and allocates internal resources from what teams report. It starts with **no prior knowledge** and must **learn from these strategic agents**. I design mechanisms that elicit near-truthful behavior while the firm learns, sacrificing as little revenue or welfare as possible (the first half of this page). My research builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory (the second half of this page).
 
 (* stands for equal contribution.)
 
