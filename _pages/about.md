@@ -34,7 +34,7 @@ My research studies how a platform should allocate resources and set prices when
 {% include pubs/AdvNetwork.md compact=true %}
 </ul>
 
-See [Publications]({{ '/publications/' | relative_url }}) for my other papers in mechanism design and learning theory :)
+See [Research]({{ '/research/' | relative_url }}) for my other papers in mechanism design and learning theory :)
 
 # Recent News
 <ul class="news-list-lite">
