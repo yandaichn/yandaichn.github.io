@@ -153,14 +153,18 @@ body.sticky-bottom-footer {
   color: var(--author-highlight-color);
 }
 
-/* "Proposed and led" mark (graduation cap), as \mentor in the CV */
+/* "Proposed and led" mark (graduation cap), superscript as \mentor in the CVs:
+   gray inside the legend, accent color next to the name */
 .author-mark {
-  font-size: 0.95em;
+  position: relative;
+  top: -0.4em;
+  font-size: 0.85em;
   color: inherit;
 }
 
 .author-highlight + .author-mark {
-  margin-left: 0.25em;
+  margin-left: 0.12em;
+  color: var(--global-theme-color);
 }
 
 /* Author-order legend at the top of the Research page */

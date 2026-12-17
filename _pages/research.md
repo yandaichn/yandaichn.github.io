@@ -10,7 +10,7 @@ A firm sets prices from what customers buy, and allocates internal resources fro
 
 My research builds upon my background in **learning theory**: bandits, online learning, learning in games, and reinforcement learning theory. My broader interests include information economics, queueing networks, and optimization for deep learning.
 
-<p class="pub-legend">First author is the lead unless marked. *: co-first author; (α-β): alphabetical order; <i class="fas fa-graduation-cap author-mark" aria-hidden="true"></i>: proposed and led the project.</p>
+<p class="pub-legend">Main contributor first unless marked. *: co-first author; (α-β): alphabetical order; <i class="fas fa-graduation-cap author-mark" aria-hidden="true"></i>: proposed and led the project.</p>
 
 # Mechanism Design, Pricing, and Resource Allocation
 <ul class="pub-list">
