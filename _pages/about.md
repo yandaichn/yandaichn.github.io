@@ -58,3 +58,11 @@ See [Research]({{ '/research/' | relative_url }}) for my other papers in mechani
   <!-- <li><span class="news-date">Sep 2022</span><span><a href="https://arxiv.org/abs/2205.13451">FTPL in Adversarial MDPs</a> accepted to <strong>NeurIPS'22</strong>.</span></li> -->
   <!-- <li><span class="news-date">May 2022</span><span><a href="https://arxiv.org/abs/2201.11921">Best-of-Both-Worlds Heavy-Tailed MABs</a> accepted to <strong>ICML'22</strong>.</span></li> -->
 </ul>
+
+# Professional Service
+**Journal Reviewer**:
+* **OR & Economics**: *Operations Research* (OR); *Mathematics of Operations Research* (MOR); *Games and Economic Behavior* (GEB).
+* **Machine Learning**: *Journal of Machine Learning Research* (JMLR); *IEEE Transactions on Pattern Analysis and Machine Intelligence* (TPAMI); *Machine Learning* (MLJ); *Transactions on Machine Learning Research* (TMLR).
+* **Networking & Systems**: *IEEE/ACM Transactions on Networking* (TON); *Performance Evaluation* (PEVA); *IEEE Internet of Things Journal* (IoT-J).
+
+**Conference Reviewer**: COLT 2025; ICML 2026 (*Gold Reviewer*), 2025, 2023; NeurIPS 2026, 2025, 2024, 2023, 2022; ICLR 2027, 2025, 2024; AISTATS 2027, 2026, 2025, 2023, 2022; AAAI 2027, 2026; ALT 2023.

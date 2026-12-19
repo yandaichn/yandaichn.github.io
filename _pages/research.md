@@ -172,11 +172,3 @@ Video|https://neurips.cc/virtual/2023/poster/69875|video
 {% endcapture %}
 {% include pub-item.html venue="NeurIPS" year="2023" content=pub %}
 </ul>
-
-# Professional Service
-**Journal Reviewer**:
-* **OR & Economics**: *Operations Research* (OR); *Mathematics of Operations Research* (MOR); *Games and Economic Behavior* (GEB).
-* **Machine Learning**: *Journal of Machine Learning Research* (JMLR); *IEEE Transactions on Pattern Analysis and Machine Intelligence* (TPAMI); *Machine Learning* (MLJ); *Transactions on Machine Learning Research* (TMLR).
-* **Networking & Systems**: *IEEE/ACM Transactions on Networking* (TON); *Performance Evaluation* (PEVA); *IEEE Internet of Things Journal* (IoT-J).
-
-**Conference Reviewer**: COLT 2025; ICML 2026 (*Gold Reviewer*), 2025, 2023; NeurIPS 2026, 2025, 2024, 2023, 2022; ICLR 2027, 2025, 2024; AISTATS 2027, 2026, 2025, 2023, 2022; AAAI 2027, 2026; ALT 2023.
